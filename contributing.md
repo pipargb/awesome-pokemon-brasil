@@ -25,3 +25,10 @@ Sites que saírem do ar, mudarem de foco ou apresentarem problemas de confiabili
 ## Código de conduta
 
 Ao contribuir, você concorda em seguir o [código de conduta](code-of-conduct.md) do projeto.
+
+## Parâmetros UTM
+
+Todos os links externos da lista levam os parâmetros
+`utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil`,
+para que cada site saiba que a visita veio desta lista. Ao sugerir um site
+novo, envie a URL limpa (sem UTM) — os parâmetros são adicionados na revisão.
