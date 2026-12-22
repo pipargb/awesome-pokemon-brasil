@@ -13,6 +13,8 @@ O ecossistema brasileiro de Pokémon é grande, mas espalhado. Esta lista reúne
 - [Preços](#preços)
 - [Consulta e meta](#consulta-e-meta)
 - [Notícias e comunidade](#notícias-e-comunidade)
+- [Canais no YouTube](#canais-no-youtube)
+- [Podcasts](#podcasts)
 - [Oficial](#oficial)
 - [Gradação](#gradação)
 - [Contribuindo](#contribuindo)
@@ -62,6 +64,20 @@ O ecossistema brasileiro de Pokémon é grande, mas espalhado. Esta lista reúne
 - [BMJ TCG](https://pokemon.bmjtcg.com.br/?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Notícias de Pokémon TCG em português: lançamentos, spoilers e torneios.
 - [Nintendo Blast](https://www.nintendoblast.com.br/?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Portal brasileiro de notícias Nintendo, com cobertura frequente de Pokémon.
 - [Pokémon Blast News](https://www.poke-blast-news.net/?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Site brasileiro de notícias e conteúdo sobre Pokémon.
+
+## Canais no YouTube
+
+- [Cast TCG](https://www.youtube.com/@casttcg?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Colecionismo de Pokémon TCG, com aberturas ao vivo, master sets e séries de Pokédex.
+- [Guizak TCG](https://www.youtube.com/@GuizakTCG?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Colecionismo e mercado de Pokémon TCG, com vlogs de lojas no Brasil e no exterior.
+- [Montalvão do Pokémon](https://www.youtube.com/@montalvaodopokemon?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Aberturas de boosters e produtos de Pokémon TCG.
+- [TCG Slab Finance](https://www.youtube.com/@tcgslabfinance?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Mercado e investimento em cartas Pokémon, com aberturas e gradação ao vivo.
+- [TiuSam](https://www.youtube.com/@tiusam182?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Notícias, unboxings, gameplays e colecionismo de Pokémon TCG.
+- [VINTCG Card Collector](https://www.youtube.com/@vintcgcardcollector?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Pokémon TCG competitivo, com partidas no TCG Live e análise de baralhos do meta.
+
+## Podcasts
+
+- [DragoNews Podcast](https://podcasts.apple.com/br/podcast/dragonews-podcast/id1553699954?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Podcast competitivo de Pokémon TCG: regras, baralhos, coleções novas e torneios.
+- [Fala Meowth](https://open.spotify.com/show/2DFNSUZtyDV39bkZOhPiUC?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Podcast brasileiro sobre o universo Pokémon, incluindo meta e coleções do TCG.
 
 ## Oficial
 
