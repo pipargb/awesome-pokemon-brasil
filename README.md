@@ -42,6 +42,7 @@ O ecossistema brasileiro de Pokémon é grande, mas espalhado. Esta lista reúne
 - [Cartas de Pokémon](https://cartasdepokemon.com.br/?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Site em português para organizar a coleção gratuitamente, com Pokédex e páginas de cartas.
 - [Match TCG](https://www.noxustcg.com.br/?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - App brasileiro para registrar a coleção, acompanhar o progresso dos sets e o valor em reais.
 - [MegaDex](https://www.megadex.com.br/?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Plataforma brasileira para organizar a coleção com catálogo em português e acompanhamento de valor.
+- [Pokelens TCG](https://pokelenstcg.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - App brasileiro para organizar a coleção offline, com preços em reais e montagem de decks.
 
 ## Preços
 
