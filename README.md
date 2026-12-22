@@ -62,6 +62,7 @@ O ecossistema brasileiro de Pokémon é grande, mas espalhado. Esta lista reúne
 ## Notícias e comunidade
 
 - [BMJ TCG](https://pokemon.bmjtcg.com.br/?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Notícias de Pokémon TCG em português: lançamentos, spoilers e torneios.
+- [CreatorsTCG](https://creatorstcg.com.br/?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Plataforma brasileira que conecta criadores de conteúdo de TCG e lojas.
 - [Nintendo Blast](https://www.nintendoblast.com.br/?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Portal brasileiro de notícias Nintendo, com cobertura frequente de Pokémon.
 - [Pokémon Blast News](https://www.poke-blast-news.net/?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Site brasileiro de notícias e conteúdo sobre Pokémon.
 
