@@ -67,17 +67,31 @@ O ecossistema brasileiro de Pokémon é grande, mas espalhado. Esta lista reúne
 
 ## Canais no YouTube
 
+- [Active Connection | POKEMCAÇADA](https://www.youtube.com/@ACTIVECONNECTION.POKEMCACADA?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Abertura diária de pacotes de Pokémon TCG e caçadas em lojas, em português, gravado de Orlando (EUA).
+- [BACON SEM SAÍDA](https://www.youtube.com/@baconsemsaida?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Unboxings e lives de abertura de Pokémon TCG com humor.
+- [Bugado Playz](https://www.youtube.com/@bugadoplayz3922?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Gameplay e baralhos de Pokémon TCG Live, notícias de coleções e lives de torneios.
 - [Cast TCG](https://www.youtube.com/@casttcg?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Colecionismo de Pokémon TCG, com aberturas ao vivo, master sets e séries de Pokédex.
+- [Emerson Carvalho - PontoCanal](https://www.youtube.com/@emersoncarvalho?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Unboxings de produtos Pokémon TCG, dicas de baralhos e guias de compra.
 - [Guizak TCG](https://www.youtube.com/@GuizakTCG?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Colecionismo e mercado de Pokémon TCG, com vlogs de lojas no Brasil e no exterior.
+- [Lucas Fonseca | Meu Game Boy](https://www.youtube.com/channel/UCHCK1MmKHE86imgfdUo5cVQ?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Colecionismo de Pokémon TCG, unboxings, lives e bastidores de loja.
+- [LuccaTCG](https://www.youtube.com/@LuccaTCG?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Aberturas de pacotes de Pokémon TCG em família e colecionismo para iniciantes.
+- [Marcondes TCG](https://www.youtube.com/@marcondesTCG?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Colecionismo e mercado de Pokémon TCG, com compra de coleções, unboxings e cartas com potencial de valorização.
 - [Montalvão do Pokémon](https://www.youtube.com/@montalvaodopokemon?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Aberturas de boosters e produtos de Pokémon TCG.
+- [Ota of TCG](https://www.youtube.com/@otaoftcg?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Gameplays, análises e dicas de Pokémon TCG Pocket.
+- [POKE LOYD](https://www.youtube.com/channel/UCkarjO4AByOvDHb3UR_gMBA?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Dicas e baralhos competitivos de Pokémon TCG e TCG Pocket, com lives de torneios.
+- [PokéRadar](https://www.youtube.com/@canalpokeradar?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Gameplay e listas de baralhos de Pokémon TCG Live.
+- [Professor Gautuz](https://www.youtube.com/@professorgautuz?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Guias de baralhos, análises de meta e gameplay de Pokémon TCG e TCG Live.
 - [TCG Slab Finance](https://www.youtube.com/@tcgslabfinance?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Mercado e investimento em cartas Pokémon, com aberturas e gradação ao vivo.
 - [TiuSam](https://www.youtube.com/@tiusam182?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Notícias, unboxings, gameplays e colecionismo de Pokémon TCG.
 - [VINTCG Card Collector](https://www.youtube.com/@vintcgcardcollector?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Pokémon TCG competitivo, com partidas no TCG Live e análise de baralhos do meta.
 
 ## Podcasts
 
+- [Area Zero - Um Podcast Pokémon](https://podcasts.apple.com/br/podcast/area-zero-um-podcast-pok%C3%A9mon/id1744019449?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Podcast semanal sobre o universo Pokémon: jogos, história e curiosidades da franquia.
+- [Casa do Carvalho - Podcast Pokémon](https://podcasts.apple.com/br/podcast/casa-do-carvalho-podcast-pok%C3%A9mon/id1088622706?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Podcast brasileiro dedicado a Pokémon, com episódios sobre jogos, anime e a franquia.
 - [DragoNews Podcast](https://podcasts.apple.com/br/podcast/dragonews-podcast/id1553699954?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Podcast competitivo de Pokémon TCG: regras, baralhos, coleções novas e torneios.
 - [Fala Meowth](https://open.spotify.com/show/2DFNSUZtyDV39bkZOhPiUC?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Podcast brasileiro sobre o universo Pokémon, incluindo meta e coleções do TCG.
+- [Podcast do Paulo Reale](https://www.youtube.com/@podcastdopauloreale?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Podcast de entrevistas sobre Pokémon TCG e retro games, incluindo colecionismo e mercado de cartas.
 
 ## Oficial
 
