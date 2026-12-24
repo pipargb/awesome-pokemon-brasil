@@ -32,6 +32,7 @@ O ecossistema brasileiro de Pokémon é grande, mas espalhado. Esta lista reúne
 - [Cartinha](https://cartinha.gg/?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Marketplace e casa de leilão de Pokémon TCG com pagamento retido até a confirmação da entrega.
 - [Jamble](https://www.jamble.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - App de live commerce de colecionáveis, com transmissões ao vivo de vendedores e compra em tempo real.
 - [Jornada Games](https://jornadagames.com.br/?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Marketplace de card games que também realiza leilões de cartas.
+- [Remata](https://remata.cards/?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Diretório brasileiro de grupos de leilões de cartas Pokémon, com regras e organizadores para conhecer antes de participar.
 
 ## Lojas e produtos selados
 
