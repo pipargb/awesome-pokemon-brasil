@@ -1,8 +1,8 @@
 # Awesome Pokémon Brasil [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> Uma lista curada de sites brasileiros de Pokémon, com foco no TCG (Estampas Ilustradas): onde comprar, leiloar, organizar a coleção, consultar preços e acompanhar a comunidade.
+> Uma lista curada de sites e eventos brasileiros de Pokémon, com foco no TCG (Estampas Ilustradas): onde comprar, leiloar, organizar a coleção, consultar preços, acompanhar a comunidade e participar de eventos.
 
-O ecossistema brasileiro de Pokémon é grande, mas espalhado. Esta lista reúne os sites que um colecionador ou jogador no Brasil realmente usa, organizados por finalidade. Sites internacionais só entram quando são referência indispensável para quem coleciona daqui (preços, consulta e gradação).
+O ecossistema brasileiro de Pokémon é grande, mas espalhado. Esta lista reúne os sites e eventos que um colecionador ou jogador no Brasil realmente usa, organizados por finalidade. Sites internacionais só entram quando são referência indispensável para quem coleciona daqui (preços, consulta e gradação).
 
 ## Sumário
 
@@ -15,6 +15,7 @@ O ecossistema brasileiro de Pokémon é grande, mas espalhado. Esta lista reúne
 - [Notícias e comunidade](#notícias-e-comunidade)
 - [Canais no YouTube](#canais-no-youtube)
 - [Podcasts](#podcasts)
+- [Eventos](#eventos)
 - [Oficial](#oficial)
 - [Gradação](#gradação)
 - [Contribuindo](#contribuindo)
@@ -94,6 +95,11 @@ O ecossistema brasileiro de Pokémon é grande, mas espalhado. Esta lista reúne
 - [DragoNews Podcast](https://podcasts.apple.com/br/podcast/dragonews-podcast/id1553699954?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Podcast competitivo de Pokémon TCG: regras, baralhos, coleções novas e torneios.
 - [Fala Meowth](https://open.spotify.com/show/2DFNSUZtyDV39bkZOhPiUC?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Podcast brasileiro sobre o universo Pokémon, incluindo meta e coleções do TCG.
 - [Podcast do Paulo Reale](https://www.youtube.com/@podcastdopauloreale?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Podcast de entrevistas sobre Pokémon TCG e retro games, incluindo colecionismo e mercado de cartas.
+
+## Eventos
+
+- [LAIC - Latin America International Championships](https://www.pokemon.com/br/play-pokemon/internationals/latin-america?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Campeonato Internacional oficial de Pokémon realizado em São Paulo, com disputas de TCG, VGC e Pokémon GO.
+- [LigaFest](https://www.ligafest.com.br/?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Festival brasileiro de jogos de cartas colecionáveis em São Paulo, com Pokémon TCG, torneios, trocas, lojas e atividades para a comunidade.
 
 ## Oficial
 
