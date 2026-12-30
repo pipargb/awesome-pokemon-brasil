@@ -23,7 +23,7 @@ O ecossistema brasileiro de Pokémon é grande, mas espalhado. Esta lista reúne
 ## Comprar cartas (marketplaces)
 
 - [BRA](https://ligabra.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Marketplace brasileiro de cartas colecionáveis com compra e venda entre usuários e lojas.
-- [Jornada Games](https://jornadagames.com.br/?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Marketplace de card games com pagamento protegido e vendedores verificados.
+- [Jornada Games](https://jornadagames.com.br/?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Marketplace de card games com pagamento protegido, vendedores verificados e leilões de cartas.
 - [Liga Pokémon](https://www.ligapokemon.com.br/?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Vitrines de lojas e ofertas de cartas avulsas, referência de preços no Brasil.
 - [MYP Cards](https://mypcards.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Marketplace de compra e venda de cartas avulsas, produtos selados e acessórios.
 
@@ -31,7 +31,6 @@ O ecossistema brasileiro de Pokémon é grande, mas espalhado. Esta lista reúne
 
 - [Cartinha](https://cartinha.gg/?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Marketplace e casa de leilão de Pokémon TCG com pagamento retido até a confirmação da entrega.
 - [Jamble](https://www.jamble.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - App de live commerce de colecionáveis, com transmissões ao vivo de vendedores e compra em tempo real.
-- [Jornada Games](https://jornadagames.com.br/?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Marketplace de card games que também realiza leilões de cartas.
 - [Remata](https://remata.cards/?utm_source=github&utm_medium=referral&utm_campaign=awesome-pokemon-brasil) - Diretório brasileiro de grupos de leilões de cartas Pokémon, com regras e organizadores para conhecer antes de participar.
 
 ## Lojas e produtos selados
